@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head><meta name="x-poe-datastore-behavior" content="local_only"><meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://code.jquery.com https://unpkg.com https://d3js.org https://threejs.org https://cdn.plot.ly https://stackpath.bootstrapcdn.com https://maps.googleapis.com https://cdn.tailwindcss.com https://ajax.googleapis.com https://kit.fontawesome.com https://cdn.datatables.net https://maxcdn.bootstrapcdn.com https://code.highcharts.com https://tako-static-assets-production.s3.amazonaws.com https://www.youtube.com https://fonts.googleapis.com https://fonts.gstatic.com https://pfst.cf2.poecdn.net https://puc.poecdn.net https://i.imgur.com https://wikimedia.org https://*.icons8.com https://*.giphy.com https://picsum.photos https://images.unsplash.com; frame-src 'self' https://www.youtube.com https://trytako.com; child-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gewinner - Próximamente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .dark .gradient-text {
+            background: linear-gradient(135deg, #a78bfa 0%, #fbbf24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .pulse-glow {
+            animation: pulse-glow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes pulse-glow {
+            from {
+                box-shadow: 0 0 20px rgba(102, 126, 234, 0.4);
+            }
+            to {
+                box-shadow: 0 0 40px rgba(102, 126, 234, 0.8);
+            }
+        }
+        
+        .dark .pulse-glow {
+            animation: pulse-glow-dark 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes pulse-glow-dark {
+            from {
+                box-shadow: 0 0 20px rgba(167, 139, 250, 0.4);
+            }
+            to {
+                box-shadow: 0 0 40px rgba(167, 139, 250, 0.8);
+            }
+        }
+        
+        .bg-animated {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        .dark .bg-animated {
+            background: linear-gradient(-45deg, #1a1a2e, #16213e, #0f3460, #533483);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+            opacity: 0.6;
+            animation: float 8s linear infinite;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5D5CDE'
+                    }
+                }
+            }
+        }
+    </script>
+<script src="https://puc.poecdn.net/authenticated_preview_page/syncedState.3f7572448765332f3047.js"></script></head>
+<body class="min-h-screen bg-animated overflow-hidden relative">
+    <!-- Particles Background -->
+    <div id="particles-container" class="absolute inset-0 pointer-events-none"></div>
+    
+    <!-- Main Content -->
+    <div class="min-h-screen flex items-center justify-center relative z-10 px-4">
+        <div class="text-center max-w-4xl mx-auto">
+            <!-- Logo/Brand Area -->
+            <div class="mb-8 floating">
+                <div class="w-24 h-24 mx-auto bg-white dark:bg-gray-800 rounded-full shadow-2xl pulse-glow flex items-center justify-center mb-6">
+                    <span class="text-3xl font-bold gradient-text">G</span>
+                </div>
+                <h1 class="text-6xl md:text-8xl font-bold mb-4">
+                    <span class="gradient-text">GEWINNER</span>
+                </h1>
+            </div>
+            
+            <!-- Main Message -->
+            <div class="bg-white/20 dark:bg-black/30 backdrop-blur-lg rounded-3xl p-8 md:p-12 shadow-2xl border border-white/30 dark:border-gray-700/30">
+                <h2 class="text-2xl md:text-4xl font-semibold text-white mb-6 leading-relaxed">
+                    Página web Gewinner en desarrollo
+                </h2>
+                <h3 class="text-3xl md:text-5xl font-bold gradient-text mb-8">
+                    PRÓXIMAMENTE
+                </h3>
+                
+                <!-- Progress Bar -->
+                <div class="w-full bg-white/20 dark:bg-black/20 rounded-full h-3 mb-8">
+                    <div class="bg-gradient-to-r from-purple-500 to-blue-500 h-3 rounded-full progress-bar" style="width: 75%"></div>
+                </div>
+                
+                <!-- Countdown or Status -->
+                <div class="flex justify-center space-x-4 text-white/80 mb-8">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold" id="days">--</div>
+                        <div class="text-sm">Días</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold" id="hours">--</div>
+                        <div class="text-sm">Horas</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold" id="minutes">--</div>
+                        <div class="text-sm">Minutos</div>
+                    </div>
+                </div>
+                
+                <!-- Call to Action -->
+                <p class="text-lg md:text-xl text-white/90 mb-8 leading-relaxed">
+                    Estamos trabajando en algo increíble. 
+                    <br class="hidden md:block">
+                    Pronto revelaremos una experiencia única.
+                </p>
+                
+                <!-- Contact Button -->
+                <button class="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-semibold py-4 px-8 rounded-full shadow-lg transform transition-all duration-300 hover:scale-105 pulse-glow text-lg">
+                    Mantenerse Informado
+                </button>
+            </div>
+            
+            <!-- Social Icons Placeholder -->
+            <div class="mt-12 flex justify-center space-x-6">
+                <div class="w-12 h-12 bg-white/20 dark:bg-black/20 backdrop-blur-sm rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 cursor-pointer">
+                    <span class="text-white text-xl">📧</span>
+                </div>
+                <div class="w-12 h-12 bg-white/20 dark:bg-black/20 backdrop-blur-sm rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 cursor-pointer">
+                    <span class="text-white text-xl">📱</span>
+                </div>
+                <div class="w-12 h-12 bg-white/20 dark:bg-black/20 backdrop-blur-sm rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 cursor-pointer">
+                    <span class="text-white text-xl">🌐</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Dark mode detection
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+        
+        // Particles effect
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.classList.add('particle');
+            
+            const size = Math.random() * 6 + 2;
+            const isDark = document.documentElement.classList.contains('dark');
+            const colors = isDark 
+                ? ['rgba(167, 139, 250, 0.6)', 'rgba(251, 191, 36, 0.6)', 'rgba(59, 130, 246, 0.6)']
+                : ['rgba(102, 126, 234, 0.6)', 'rgba(118, 75, 162, 0.6)', 'rgba(59, 130, 246, 0.6)'];
+            
+            particle.style.width = size + 'px';
+            particle.style.height = size + 'px';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            particle.style.animationDuration = (Math.random() * 3 + 5) + 's';
+            particle.style.animationDelay = Math.random() * 2 + 's';
+            
+            document.getElementById('particles-container').appendChild(particle);
+            
+            setTimeout(() => {
+                particle.remove();
+            }, 8000);
+        }
+        
+        // Create particles periodically
+        setInterval(createParticle, 300);
+        
+        // Simple countdown (placeholder)
+        function updateCountdown() {
+            const now = new Date();
+            const target = new Date(now.getTime() + (30 * 24 * 60 * 60 * 1000)); // 30 days from now
+            
+            const diff = target - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+        }
+        
+        updateCountdown();
+        setInterval(updateCountdown, 60000); // Update every minute
+        
+        // Smooth progress bar animation
+        window.addEventListener('load', () => {
+            const progressBar = document.querySelector('.progress-bar');
+            progressBar.style.width = '0%';
+            setTimeout(() => {
+                progressBar.style.transition = 'width 2s ease-out';
+                progressBar.style.width = '75%';
+            }, 500);
+        });
+    </script>
+
+
+</body></html>
